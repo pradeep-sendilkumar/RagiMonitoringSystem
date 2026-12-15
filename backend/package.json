@@ -1,0 +1,17 @@
+{
+  "name": "ragi-monitor-backend",
+  "version": "0.1.0",
+  "description": "Ragi grain storage monitoring - backend API + dashboard",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "sim": "node ../simulator/simulate.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

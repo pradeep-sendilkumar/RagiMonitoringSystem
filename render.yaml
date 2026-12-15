@@ -1,0 +1,14 @@
+# Render Blueprint for the Ragi Monitor backend.
+# In Render: New + -> Blueprint -> pick this repo. Then set DEVICE_KEY when prompted.
+services:
+  - type: web
+    name: ragi-monitor
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DEVICE_KEY
+        sync: false   # you set this secret value in the Render dashboard
